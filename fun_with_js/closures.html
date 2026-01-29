@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>closure aur chai</title>
+</head>
+<body style="background-color: #313131;"></body>
+<body>
+    
+</body>
+<script>
+    // function init() {
+    // let name = "Mozilla"; 
+    
+    // function displayName() {
+
+    //     console.log(name); 
+    // }
+    // displayName();
+    // }
+    // init();
+
+    function outer(){
+        let userName="shivam"
+        function inner(){
+            console.log("INNER",userName);
+            
+        }
+        inner()
+    }
+    outer()
+    console.log("too outer",userName);
+    
+</script>
+</html>
